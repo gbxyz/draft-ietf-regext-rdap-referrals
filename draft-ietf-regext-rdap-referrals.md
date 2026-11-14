@@ -428,7 +428,7 @@ IANA is requested to register the following value into the [@rdap-json-values] r
 
 **Description:** No redirect of the requested type is available for this resource.
 
-**Registrant Name:** IESG
+**Registrant Name:** IETF
 
 **Registrant Contact Information:** iesg@ietf.org
 
