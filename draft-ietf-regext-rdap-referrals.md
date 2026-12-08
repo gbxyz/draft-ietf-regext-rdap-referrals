@@ -456,7 +456,7 @@ the origin server has _a priori_ knowledge of the target server's ability to pro
 with this extension.
 
 A redirect loop will occur if a server issues a redirect causing a client to follow
-redirects back to a previous server queried during the processing of the same query.
+redirects back to a previous resource queried during the processing of the same query.
 Clients **MUST** cancel any queries when a redirect loop is detected. Servers **MUST NOT**
 issue responses that cause redirect loops.
 
