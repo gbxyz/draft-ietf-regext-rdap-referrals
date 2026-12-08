@@ -386,38 +386,6 @@ IANA is requested to register the following value into the [@link-relations] reg
 
 **Reference:** This document once published as an RFC.
 
-### rdap-related-top
-
-**Relation Name:** rdap-related-top
-
-**Description:** Refers to an RDAP resource related to another RDAP resource at the top of a hierarchy, such as a hierarchy described in [@!RFC9910].
-
-**Reference:** This document once published as an RFC.
-
-### rdap-related-bottom
-
-**Relation Name:** rdap-related-bottom
-
-**Description:** Refers to an RDAP resource related to another RDAP resource at the bottom of a hierarchy, such as a hierarchy described in [@!RFC9910].
-
-**Reference:** This document once published as an RFC.
-
-### rdap-related-up
-
-**Relation Name:** rdap-related-up
-
-**Description:** Refers to an RDAP resource related to another RDAP resource one level up in a hierarchy, such as a hierarchy described in [@!RFC9910].
-
-**Reference:** This document once published as an RFC.
-
-### rdap-related-down
-
-**Relation Name:** rdap-related-down
-
-**Description:** Refers to an RDAP resource related to another RDAP resource one level down in a hierarchy, such as a hierarchy described in [@!RFC9910].
-
-**Reference:** This document once published as an RFC.
-
 ## RDAP JSON Values {#rdapjsonvalues}
 
 IANA is requested to register the following value into the [@rdap-json-values] registry:
