@@ -302,7 +302,7 @@ target server of the redirect supports this extension.
 
 A client can signal to a server, using the method specified in [@!I-D.ietf-regext-rdap-x-media-type],
 the preference to not receive a redirect in response to a lookup query using the "`noRedirect0`" extension
-identifier in the "`Accept` header field". Because there is no guarantee that a server can honor this signal,
+identifier in the "`Accept`" header field. Because there is no guarantee that a server can honor this signal,
 a client **MUST** be capable of processing a redirect received in response to a request that includes this signal,
 even if it then ignores it.
 
