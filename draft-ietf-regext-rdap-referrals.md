@@ -60,7 +60,7 @@ For example, in the domain space, an RDAP record for a domain name received from
 the registry operator may include a link for the RDAP record for the same
 object provided by the sponsoring registrar (for example, see
 [@gtld-rdap-profile], in which links to registrar RDAP URLs are provided by using a link object with
-the `related` relation), while in the IP address space, an RDAP record for an
+the "`related`" relation), while in the IP address space, an RDAP record for an
 address allocation may include links to enclosing or sibling prefixes.
 
 In both cases, RDAP service users are often equally if not more interested in
