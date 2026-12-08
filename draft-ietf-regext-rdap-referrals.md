@@ -291,8 +291,8 @@ Location: https://rdap2.example/redirects0_ref/rdap-example/exampleFoo_thing/abc
 
 Note "rdap-example" is not a real relationship and is provided only for demostration purposes.
 
-In this scenario rdap1.example is redirecting to rdap2.example with a "/redirects0_ref" path. However,
-not all servers may support this extension. Therefore, the "/redirects0_ref" path defined in this
+In this scenario `rdap1.example` is redirecting to `rdap2.example` with a "`/redirects0_ref`" path. However,
+not all servers may support this extension. Therefore, the "`/redirects0_ref`" path defined in this
 specification **MUST** only be used in an HTTP redirect if the server issuing the redirect is assured that the
 target server of the redirect supports this extension.
 
