@@ -301,12 +301,13 @@ target server of the redirect supports this extension.
 ## Usage of noRedirects0
 
 A client can signal to a server, using the method specified in [@!I-D.ietf-regext-rdap-x-media-type],
-the preference to not receive a redirect using the `noRedirect0` extension
-identifier. Because there is no guarantee that a server can honor this signal,
-a client MUST be capable of processing a redirect if this signal is sent.
+the preference to not receive a redirect in response to a lookup query using the "`noRedirect0`" extension
+identifier in the "`Accept`" header field. Because there is no guarantee that a server can honor this signal,
+a client **MUST** be capable of processing a redirect received in response to a request that includes this signal,
+even if it then ignores it.
 
 If a server honors the `noRedirects0` extension and does not issue a redirect,
-the server MUST respond with an RDAP resource as identified by the media type
+the server **MUST** respond with an RDAP resource as identified by the media type
 specified in [@!RFC7480] (i.e., the response cannot be a web page or some other
 resource that is not parsable as RDAP JSON).
 
